@@ -36,8 +36,28 @@ const Navbar = () => {
     >
       <div className="reggae-stripe" />
       <div className="container mx-auto flex items-center justify-between px-4 py-4">
-        <Link to="/" className="font-display text-2xl text-primary text-glow-green">
-          🌴 Phratamnak Reggae
+        <Link to="/" className="flex items-center gap-2 group">
+          <motion.span
+            className="text-3xl"
+            animate={{ rotate: [0, -10, 10, -5, 0] }}
+            transition={{ duration: 2, repeat: Infinity, repeatDelay: 3 }}
+          >
+            🌴
+          </motion.span>
+          <motion.span
+            className="font-display text-2xl text-primary"
+            whileHover={{ scale: 1.05 }}
+            animate={{
+              textShadow: [
+                "0 0 8px hsl(var(--primary) / 0.4)",
+                "0 0 20px hsl(var(--primary) / 0.8)",
+                "0 0 8px hsl(var(--primary) / 0.4)",
+              ],
+            }}
+            transition={{ duration: 2, repeat: Infinity }}
+          >
+            Phratamnak Reggae
+          </motion.span>
         </Link>
 
         {/* Desktop */}
