@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
-import { MapPin, Clock, Phone, MessageCircle, Instagram, Facebook } from "lucide-react";
+import { MapPin, Clock, Phone, MessageCircle, Instagram, Facebook, Navigation, Car, Bike } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import contactHero from "@/assets/contact-hero.jpg";
 
 const Contact = () => {
   return (
@@ -11,7 +12,7 @@ const Contact = () => {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center mb-12"
         >
           <h2 className="text-3xl md:text-5xl font-display text-secondary text-glow-yellow mb-4">
             Come for the Music
@@ -19,13 +20,24 @@ const Contact = () => {
           <p className="text-2xl font-display text-foreground/80">Stay for the Vibes.</p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {/* Hero image */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          className="relative rounded-xl overflow-hidden mb-12 aspect-[16/7]"
+        >
+          <img src={contactHero} alt="Reggae Bar exterior at night" className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+        </motion.div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
           {/* Info */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="space-y-6"
+            className="space-y-4"
           >
             <div className="glass-card p-6 flex items-start gap-4">
               <MapPin className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
@@ -40,6 +52,7 @@ const Contact = () => {
               <div>
                 <h3 className="font-display text-lg text-foreground mb-1">Hours</h3>
                 <p className="text-muted-foreground">Daily: 4 PM – 2 AM</p>
+                <p className="text-xs text-muted-foreground mt-1">Happy Hour: 5 PM – 8 PM</p>
               </div>
             </div>
 
@@ -48,6 +61,7 @@ const Contact = () => {
               <div>
                 <h3 className="font-display text-lg text-foreground mb-1">Get in Touch</h3>
                 <p className="text-muted-foreground">+66 XX XXX XXXX</p>
+                <p className="text-xs text-muted-foreground mt-1">WhatsApp or call anytime after 3 PM</p>
               </div>
             </div>
 
@@ -85,6 +99,38 @@ const Contact = () => {
             />
           </motion.div>
         </div>
+
+        {/* How to get here */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+        >
+          <h3 className="font-display text-2xl text-primary text-glow-green text-center mb-6">How to Get Here</h3>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="glass-card p-5 text-center">
+              <Car className="w-8 h-8 text-secondary mx-auto mb-3" />
+              <h4 className="font-display text-foreground mb-2">By Taxi / Grab</h4>
+              <p className="text-sm text-muted-foreground">
+                Tell the driver "Phratamnak Soi 5" or share the Google Maps pin. About 10 min from Walking Street.
+              </p>
+            </div>
+            <div className="glass-card p-5 text-center">
+              <Bike className="w-8 h-8 text-primary mx-auto mb-3" />
+              <h4 className="font-display text-foreground mb-2">By Motorbike</h4>
+              <p className="text-sm text-muted-foreground">
+                Easy ride up Phratamnak hill. Free parking right outside the bar. Helmets on!
+              </p>
+            </div>
+            <div className="glass-card p-5 text-center">
+              <Navigation className="w-8 h-8 text-accent mx-auto mb-3" />
+              <h4 className="font-display text-foreground mb-2">Songthaew</h4>
+              <p className="text-sm text-muted-foreground">
+                Take a baht bus to Phratamnak junction, then a short 5-minute walk up the hill.
+              </p>
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
