@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Music, Wine, PartyPopper, Camera, MapPin, Star, Clock, Users, TreePalm, Flame, Quote } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import PageLayout from "@/components/PageLayout";
+import PageTransition from "@/components/PageTransition";
 import Hero from "@/components/Hero";
 import gallery1 from "@/assets/gallery-1.jpg";
 import gallery3 from "@/assets/gallery-3.jpg";
@@ -43,6 +44,7 @@ const stats = [
 const Index = () => {
   return (
     <PageLayout>
+      <PageTransition>
       <Hero />
       <div className="reggae-stripe" />
 
@@ -420,6 +422,7 @@ const Index = () => {
       </section>
 
       <div className="reggae-stripe" />
+      </PageTransition>
     </PageLayout>
   );
 };
