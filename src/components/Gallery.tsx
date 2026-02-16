@@ -1,14 +1,16 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
+import gallery1 from "@/assets/gallery-1.jpg";
+import gallery2 from "@/assets/gallery-2.jpg";
+import gallery3 from "@/assets/gallery-3.jpg";
+import gallery4 from "@/assets/gallery-4.jpg";
 
 const galleryImages = [
-  { src: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&h=400&fit=crop", alt: "Live music night" },
-  { src: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&h=400&fit=crop", alt: "DJ set" },
-  { src: "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&h=400&fit=crop", alt: "Tropical cocktails" },
-  { src: "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=600&h=400&fit=crop", alt: "Neon bar vibes" },
-  { src: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&h=400&fit=crop", alt: "Crowd dancing" },
-  { src: "https://images.unsplash.com/photo-1567696911980-2eed69a46042?w=600&h=400&fit=crop", alt: "Tropical drinks" },
+  { src: gallery1, alt: "Phratamnak Reggae Bar exterior with neon sign" },
+  { src: gallery2, alt: "Live entertainment at Reggae Bar" },
+  { src: gallery3, alt: "Bar vibes and pool tables" },
+  { src: gallery4, alt: "Reggae Bar nightlife atmosphere" },
 ];
 
 const Gallery = () => {
@@ -27,7 +29,7 @@ const Gallery = () => {
           <p className="text-muted-foreground">Nights you won't forget.</p>
         </motion.div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+        <div className="grid grid-cols-2 md:grid-cols-2 gap-3">
           {galleryImages.map((img, i) => (
             <motion.button
               key={i}
@@ -72,7 +74,7 @@ const Gallery = () => {
                 initial={{ scale: 0.8, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
                 exit={{ scale: 0.8, opacity: 0 }}
-                src={galleryImages[selected].src.replace("w=600&h=400", "w=1200&h=800")}
+                src={galleryImages[selected].src}
                 alt={galleryImages[selected].alt}
                 className="max-w-full max-h-[85vh] rounded-xl object-contain"
               />

@@ -31,7 +31,7 @@ const Contact = () => {
               <MapPin className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
               <div>
                 <h3 className="font-display text-lg text-foreground mb-1">Location</h3>
-                <p className="text-muted-foreground">Phratamnak Hill, Pattaya, Thailand</p>
+                <p className="text-muted-foreground">389 1179 Phra Tam Nak 5, Pattaya City, Bang Lamung District, Chon Buri 20150</p>
               </div>
             </div>
 
@@ -39,8 +39,7 @@ const Contact = () => {
               <Clock className="w-6 h-6 text-secondary flex-shrink-0 mt-1" />
               <div>
                 <h3 className="font-display text-lg text-foreground mb-1">Hours</h3>
-                <p className="text-muted-foreground">Mon – Thu: 5 PM – 1 AM</p>
-                <p className="text-muted-foreground">Fri – Sun: 4 PM – 2 AM</p>
+                <p className="text-muted-foreground">Daily: 4 PM – 2 AM</p>
               </div>
             </div>
 
@@ -75,7 +74,7 @@ const Contact = () => {
             className="glass-card overflow-hidden rounded-xl h-[400px]"
           >
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3892.2!2d100.87!3d12.91!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU0JzM2LjAiTiAxMDDCsDUyJzEyLjAiRQ!5e0!3m2!1sen!2sth!4v1"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3892.2!2d100.87!3d12.91!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310297ea7cd2d5a5%3A0x85a33f92042e132e!2sPHRATAMNAK%20REGGAE%20BAR%20PATTAYA!5e0!3m2!1sen!2sth!4v1"
               width="100%"
               height="100%"
               style={{ border: 0 }}
