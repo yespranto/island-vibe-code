@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import { PartyPopper, Calendar, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -70,7 +71,7 @@ const Events = () => {
             Let us host your next celebration. Custom packages, drink deals, and dedicated DJ sets available.
           </p>
           <Button variant="glow" size="lg" asChild>
-            <a href="#contact">Get in Touch</a>
+            <Link to="/contact">Get in Touch</Link>
           </Button>
         </motion.div>
       </div>

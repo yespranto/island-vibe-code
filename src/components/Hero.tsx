@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import heroBg from "@/assets/hero-bg.jpg";
 import heroVideo from "@/assets/hero-video.mp4";
@@ -63,13 +64,13 @@ const Hero = () => {
             className="flex flex-wrap justify-center gap-4 mt-4"
           >
             <Button variant="glow" size="lg" asChild>
-              <a href="#contact">Visit Us</a>
+              <Link to="/contact">Visit Us</Link>
             </Button>
             <Button variant="glow-outline" size="lg" asChild>
-              <a href="#events">Events</a>
+              <Link to="/events">Events</Link>
             </Button>
             <Button variant="glow-yellow" size="lg" asChild>
-              <a href="#events">Book a Party</a>
+              <Link to="/events">Book a Party</Link>
             </Button>
           </motion.div>
         </motion.div>

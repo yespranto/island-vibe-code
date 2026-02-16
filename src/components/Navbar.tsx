@@ -1,26 +1,32 @@
 import { useState, useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "Vibe", href: "#about" },
-  { label: "Music", href: "#music" },
-  { label: "Drinks", href: "#drinks" },
-  { label: "Events", href: "#events" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "Vibe", href: "/vibe" },
+  { label: "Music", href: "/music" },
+  { label: "Drinks", href: "/drinks" },
+  { label: "Events", href: "/events" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  useEffect(() => {
+    setMobileOpen(false);
+  }, [location.pathname]);
 
   return (
     <nav
@@ -30,20 +36,24 @@ const Navbar = () => {
     >
       <div className="reggae-stripe" />
       <div className="container mx-auto flex items-center justify-between px-4 py-4">
-        <a href="#home" className="font-display text-2xl text-primary text-glow-green">
+        <Link to="/" className="font-display text-2xl text-primary text-glow-green">
           🌴 Phratamnak Reggae
-        </a>
+        </Link>
 
         {/* Desktop */}
         <div className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
-            <a
+            <Link
               key={link.href}
-              href={link.href}
-              className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors duration-300"
+              to={link.href}
+              className={`text-sm font-medium transition-colors duration-300 ${
+                location.pathname === link.href
+                  ? "text-primary"
+                  : "text-foreground/80 hover:text-primary"
+              }`}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </div>
 
@@ -68,14 +78,17 @@ const Navbar = () => {
           >
             <div className="flex flex-col gap-4 px-6 py-6">
               {navLinks.map((link) => (
-                <a
+                <Link
                   key={link.href}
-                  href={link.href}
-                  className="text-lg font-medium text-foreground/80 hover:text-primary transition-colors"
-                  onClick={() => setMobileOpen(false)}
+                  to={link.href}
+                  className={`text-lg font-medium transition-colors ${
+                    location.pathname === link.href
+                      ? "text-primary"
+                      : "text-foreground/80 hover:text-primary"
+                  }`}
                 >
                   {link.label}
-                </a>
+                </Link>
               ))}
             </div>
           </motion.div>
