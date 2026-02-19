@@ -17,19 +17,25 @@ import barPhoto9b from "@/assets/bar-photo-9b.webp";
 import barPhoto10 from "@/assets/bar-photo-10.webp";
 import barPhoto11 from "@/assets/bar-photo-11.webp";
 import barPhoto11b from "@/assets/bar-photo-11b.webp";
+import barPhoto11c from "@/assets/bar-photo-11c.webp";
+import barPhoto13 from "@/assets/bar-photo-13.webp";
+import barPhoto16 from "@/assets/bar-photo-16.webp";
 
 const galleryImages = [
-  { src: barPhoto10, alt: "Phratamnak Reggae Bar exterior" },
+  { src: barPhoto16, alt: "Phratamnak Reggae Bar wide exterior at night" },
   { src: barPhoto7, alt: "Busy night at the bar" },
   { src: barPhoto2, alt: "Birthday celebration at Reggae Bar" },
   { src: barPhoto4b, alt: "The bar counter with reggae art" },
-  { src: barPhoto5, alt: "Pool table and neon lights" },
+  { src: barPhoto13, alt: "Pool table with neon green and red lights" },
   { src: barPhoto3, alt: "Bar atmosphere with friends" },
-  { src: barPhoto11b, alt: "Reggae Bar at night from outside" },
+  { src: barPhoto11c, alt: "Reggae Bar at night from outside" },
   { src: barPhoto6b, alt: "Bar interior with reggae decor" },
   { src: barPhoto8b, alt: "Pool area and lounge seating" },
+  { src: barPhoto10, alt: "Reggae Bar exterior daytime with balloons" },
   { src: barPhoto9b, alt: "Open-air bar view to the street" },
+  { src: barPhoto5, alt: "Pool game night under neon lights" },
   { src: barPhoto1, alt: "Good vibes at the bar" },
+  { src: barPhoto11b, alt: "Reggae Bar nighttime street view" },
   { src: barPhoto11, alt: "Caribbean vibes in Pattaya" },
 ];
 
