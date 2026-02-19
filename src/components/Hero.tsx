@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import heroBg from "@/assets/hero-bg.jpg";
-import heroVideo from "@/assets/hero-video2.mp4";
+import heroVideo from "@/assets/hero-video.mp4";
 
 const Equalizer = () => (
   <div className="flex items-end gap-1 h-8">
