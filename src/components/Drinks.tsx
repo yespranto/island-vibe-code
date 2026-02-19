@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Beer, Wine, Clock, Flame, Leaf } from "lucide-react";
-import drinksHero from "@/assets/drinks-hero.jpg";
-import drinksBeer from "@/assets/drinks-beer.jpg";
+import drinksHero from "@/assets/bar-photo-6.webp";
+import drinksBeer from "@/assets/bar-photo-8.webp";
 
 const cocktails = [
   { name: "Island Sunset", desc: "Rum, mango, passion fruit, lime", price: "฿199" },
