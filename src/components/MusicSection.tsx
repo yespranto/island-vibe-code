@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Music, Mic, Radio, Guitar, Headphones, Disc3 } from "lucide-react";
-import musicHero from "@/assets/music-hero.jpg";
-import musicBand from "@/assets/music-band.jpg";
+import musicHero from "@/assets/bar-photo-9.webp";
+import musicBand from "@/assets/bar-photo-11.webp";
 
 const genres = [
   { name: "Reggae", icon: Music, color: "text-primary glow-green", desc: "Roots & one-drop rhythms" },

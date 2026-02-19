@@ -1,28 +1,20 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
-import gallery1 from "@/assets/gallery-1.jpg";
-import gallery2 from "@/assets/gallery-2.jpg";
-import gallery3 from "@/assets/gallery-3.jpg";
-import gallery4 from "@/assets/gallery-4.jpg";
-import gallery5 from "@/assets/gallery-5.jpg";
-import gallery6 from "@/assets/gallery-6.jpg";
-import drinksHero from "@/assets/drinks-hero.jpg";
-import musicBand from "@/assets/music-band.jpg";
-import eventsParty from "@/assets/events-party.jpg";
-import vibeHero from "@/assets/vibe-hero.jpg";
+import barPhoto1 from "@/assets/bar-photo-1.webp";
+import barPhoto4 from "@/assets/bar-photo-4.webp";
+import barPhoto6 from "@/assets/bar-photo-6.webp";
+import barPhoto8 from "@/assets/bar-photo-8.webp";
+import barPhoto9 from "@/assets/bar-photo-9.webp";
+import barPhoto11 from "@/assets/bar-photo-11.webp";
 
 const galleryImages = [
-  { src: gallery1, alt: "Phratamnak Reggae Bar exterior with neon sign" },
-  { src: gallery2, alt: "Live entertainment at Reggae Bar" },
-  { src: gallery3, alt: "Bar vibes and pool tables" },
-  { src: gallery4, alt: "Reggae Bar nightlife atmosphere" },
-  { src: gallery5, alt: "Friends playing pool at the bar" },
-  { src: gallery6, alt: "International crowd enjoying cocktails" },
-  { src: drinksHero, alt: "Signature tropical cocktails" },
-  { src: musicBand, alt: "Live reggae band on stage" },
-  { src: eventsParty, alt: "Private party celebration" },
-  { src: vibeHero, alt: "Cozy bar interior with pool table" },
+  { src: barPhoto1, alt: "Phratamnak Reggae Bar vibes" },
+  { src: barPhoto4, alt: "Bar atmosphere and good times" },
+  { src: barPhoto6, alt: "Reggae Bar nightlife" },
+  { src: barPhoto8, alt: "Friends at the bar" },
+  { src: barPhoto9, alt: "Live music and entertainment" },
+  { src: barPhoto11, alt: "Caribbean vibes in Pattaya" },
 ];
 
 const Gallery = () => {
