@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { MapPin, Clock, Phone, MessageCircle, Instagram, Facebook, Navigation, Car, Bike } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import contactHero from "@/assets/bar-photo-6.webp";
+import contactHero from "@/assets/bar-photo-10.webp";
 
 const Contact = () => {
   return (
