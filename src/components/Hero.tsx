@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import heroBg from "@/assets/hero-bg.jpg";
-import heroVideo from "@/assets/hero-video.mp4";
+import heroVideo from "@/assets/hero-video2.mp4";
 
 const Equalizer = () => (
   <div className="flex items-end gap-1 h-8">
@@ -16,14 +16,7 @@ const Hero = () => {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background video */}
-      <video
-        autoPlay
-        muted
-        loop
-        playsInline
-        poster={heroBg}
-        className="absolute inset-0 w-full h-full object-cover"
-      >
+      <video autoPlay muted loop playsInline poster={heroBg} className="absolute inset-0 w-full h-full object-cover">
         <source src={heroVideo} type="video/mp4" />
       </video>
       {/* Overlay */}
@@ -80,7 +73,10 @@ const Hero = () => {
       <div className="absolute bottom-0 left-0 text-7xl opacity-20 float-animation pointer-events-none select-none">
         🌴
       </div>
-      <div className="absolute top-20 right-10 text-5xl opacity-10 float-animation pointer-events-none select-none" style={{ animationDelay: "2s" }}>
+      <div
+        className="absolute top-20 right-10 text-5xl opacity-10 float-animation pointer-events-none select-none"
+        style={{ animationDelay: "2s" }}
+      >
         🌿
       </div>
     </section>
