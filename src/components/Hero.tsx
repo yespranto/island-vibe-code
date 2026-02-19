@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import heroBg from "@/assets/hero-bg.jpg";
-import heroVideo from "@/assets/hero-video.mp4";
 
 const Equalizer = () => (
   <div className="flex items-end gap-1 h-8">
@@ -15,10 +14,8 @@ const Equalizer = () => (
 const Hero = () => {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background video */}
-      <video autoPlay muted loop playsInline poster={heroBg} className="absolute inset-0 w-full h-full object-cover">
-        <source src={heroVideo} type="video/mp4" />
-      </video>
+      {/* Background image */}
+      <img src={heroBg} alt="" className="absolute inset-0 w-full h-full object-cover" />
       {/* Overlay */}
       <div className="absolute inset-0 bg-background/60" />
       {/* Gradient overlay */}
