@@ -2,8 +2,8 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { PartyPopper, Calendar, Users, Sparkles, Gift, Music } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import eventsHero from "@/assets/bar-photo-1.webp";
-import eventsParty from "@/assets/bar-photo-4.webp";
+import eventsHero from "@/assets/bar-photo-2.webp";
+import eventsParty from "@/assets/bar-photo-5.webp";
 
 const events = [
   {

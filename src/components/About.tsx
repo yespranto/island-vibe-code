@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { TreePalm, Users, Wind, Music, Heart, Gamepad2, Globe, Utensils } from "lucide-react";
-import vibeHero from "@/assets/bar-photo-4.webp";
+import vibeHero from "@/assets/bar-photo-7.webp";
 
 const features = [
   { icon: TreePalm, label: "Relaxed island atmosphere" },

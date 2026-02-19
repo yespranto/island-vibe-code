@@ -2,18 +2,34 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import barPhoto1 from "@/assets/bar-photo-1.webp";
+import barPhoto2 from "@/assets/bar-photo-2.webp";
+import barPhoto3 from "@/assets/bar-photo-3.webp";
 import barPhoto4 from "@/assets/bar-photo-4.webp";
+import barPhoto4b from "@/assets/bar-photo-4b.webp";
+import barPhoto5 from "@/assets/bar-photo-5.webp";
 import barPhoto6 from "@/assets/bar-photo-6.webp";
+import barPhoto6b from "@/assets/bar-photo-6b.webp";
+import barPhoto7 from "@/assets/bar-photo-7.webp";
 import barPhoto8 from "@/assets/bar-photo-8.webp";
+import barPhoto8b from "@/assets/bar-photo-8b.webp";
 import barPhoto9 from "@/assets/bar-photo-9.webp";
+import barPhoto9b from "@/assets/bar-photo-9b.webp";
+import barPhoto10 from "@/assets/bar-photo-10.webp";
 import barPhoto11 from "@/assets/bar-photo-11.webp";
+import barPhoto11b from "@/assets/bar-photo-11b.webp";
 
 const galleryImages = [
-  { src: barPhoto1, alt: "Phratamnak Reggae Bar vibes" },
-  { src: barPhoto4, alt: "Bar atmosphere and good times" },
-  { src: barPhoto6, alt: "Reggae Bar nightlife" },
-  { src: barPhoto8, alt: "Friends at the bar" },
-  { src: barPhoto9, alt: "Live music and entertainment" },
+  { src: barPhoto10, alt: "Phratamnak Reggae Bar exterior" },
+  { src: barPhoto7, alt: "Busy night at the bar" },
+  { src: barPhoto2, alt: "Birthday celebration at Reggae Bar" },
+  { src: barPhoto4b, alt: "The bar counter with reggae art" },
+  { src: barPhoto5, alt: "Pool table and neon lights" },
+  { src: barPhoto3, alt: "Bar atmosphere with friends" },
+  { src: barPhoto11b, alt: "Reggae Bar at night from outside" },
+  { src: barPhoto6b, alt: "Bar interior with reggae decor" },
+  { src: barPhoto8b, alt: "Pool area and lounge seating" },
+  { src: barPhoto9b, alt: "Open-air bar view to the street" },
+  { src: barPhoto1, alt: "Good vibes at the bar" },
   { src: barPhoto11, alt: "Caribbean vibes in Pattaya" },
 ];
 
@@ -51,7 +67,7 @@ const Gallery = () => {
               transition={{ delay: i * 0.05 }}
               onClick={() => setSelected(i)}
               className={`relative overflow-hidden rounded-lg group cursor-pointer ${
-                i === 0 || i === 5 ? "md:row-span-2 aspect-[3/4]" : "aspect-[3/2]"
+                i === 0 || i === 6 ? "md:row-span-2 aspect-[3/4]" : "aspect-[3/2]"
               }`}
             >
               <img
