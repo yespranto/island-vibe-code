@@ -5,21 +5,25 @@ import { Button } from "@/components/ui/button";
 import PageLayout from "@/components/PageLayout";
 import PageTransition from "@/components/PageTransition";
 import Hero from "@/components/Hero";
-import gallery1 from "@/assets/gallery-1.jpg";
-import gallery3 from "@/assets/gallery-3.jpg";
-import gallery6 from "@/assets/gallery-6.jpg";
-import drinksHero from "@/assets/drinks-hero.jpg";
-import musicHero from "@/assets/music-hero.jpg";
-import eventsHero from "@/assets/events-hero.jpg";
-import vibeHero from "@/assets/vibe-hero.jpg";
+import barPhoto7 from "@/assets/bar-photo-7.webp";
+import barPhoto3 from "@/assets/bar-photo-3.webp";
+import barPhoto13 from "@/assets/bar-photo-13.webp";
+import barPhoto4b from "@/assets/bar-photo-4b.webp";
+import barPhoto6b from "@/assets/bar-photo-6b.webp";
+import barPhoto2 from "@/assets/bar-photo-2.webp";
+import barPhoto5 from "@/assets/bar-photo-5.webp";
+import barPhoto8b from "@/assets/bar-photo-8b.webp";
+import barPhoto10 from "@/assets/bar-photo-10.webp";
+import barPhoto9b from "@/assets/bar-photo-9b.webp";
+import barPhoto16 from "@/assets/bar-photo-16.webp";
 
 const sections = [
-  { title: "Our Vibe", desc: "Your laid-back escape where island rhythms meet Pattaya nightlife.", icon: TreePalm, link: "/vibe", color: "text-primary", image: vibeHero },
-  { title: "Music & Entertainment", desc: "Live DJs, guest bands, jam nights — feel the groove every night.", icon: Music, link: "/music", color: "text-secondary", image: musicHero },
-  { title: "Drinks & Specials", desc: "Tropical cocktails, rum specials, and ice-cold beers.", icon: Wine, link: "/drinks", color: "text-accent", image: drinksHero },
-  { title: "Events & Parties", desc: "Full moon parties, dancehall Fridays, and private bookings.", icon: PartyPopper, link: "/events", color: "text-secondary", image: eventsHero },
-  { title: "Gallery", desc: "Nights you won't forget — see the vibes in action.", icon: Camera, link: "/gallery", color: "text-primary", image: gallery1 },
-  { title: "Find Us", desc: "Come for the music. Stay for the vibes.", icon: MapPin, link: "/contact", color: "text-accent", image: gallery3 },
+  { title: "Our Vibe", desc: "Your laid-back escape where island rhythms meet Pattaya nightlife.", icon: TreePalm, link: "/vibe", color: "text-primary", image: barPhoto7 },
+  { title: "Music & Entertainment", desc: "Live DJs, guest bands, jam nights — feel the groove every night.", icon: Music, link: "/music", color: "text-secondary", image: barPhoto6b },
+  { title: "Drinks & Specials", desc: "Tropical cocktails, rum specials, and ice-cold beers.", icon: Wine, link: "/drinks", color: "text-accent", image: barPhoto3 },
+  { title: "Events & Parties", desc: "Full moon parties, dancehall Fridays, and private bookings.", icon: PartyPopper, link: "/events", color: "text-secondary", image: barPhoto2 },
+  { title: "Gallery", desc: "Nights you won't forget — see the vibes in action.", icon: Camera, link: "/gallery", color: "text-primary", image: barPhoto13 },
+  { title: "Find Us", desc: "Come for the music. Stay for the vibes.", icon: MapPin, link: "/contact", color: "text-accent", image: barPhoto16 },
 ];
 
 const featuredDrinks = [
@@ -81,7 +85,7 @@ const Index = () => {
               viewport={{ once: true }}
               className="rounded-xl overflow-hidden aspect-[4/3]"
             >
-              <img src={vibeHero} alt="Inside the bar" className="w-full h-full object-cover" />
+              <img src={barPhoto7} alt="Inside the bar" className="w-full h-full object-cover" />
             </motion.div>
             <motion.div
               initial={{ opacity: 0, x: 30 }}
@@ -114,7 +118,7 @@ const Index = () => {
       <section className="px-4 pb-8">
         <div className="container mx-auto max-w-6xl">
           <div className="grid grid-cols-3 gap-3 h-48 md:h-64">
-            {[gallery1, gallery6, musicHero].map((img, i) => (
+            {[barPhoto5, barPhoto9b, barPhoto8b].map((img, i) => (
               <motion.div
                 key={i}
                 initial={{ opacity: 0, scale: 0.9 }}
@@ -174,7 +178,7 @@ const Index = () => {
               viewport={{ once: true }}
               className="rounded-xl overflow-hidden aspect-[4/3]"
             >
-              <img src={drinksHero} alt="Tropical cocktails" className="w-full h-full object-cover" />
+              <img src={barPhoto4b} alt="Bar counter and drinks" className="w-full h-full object-cover" />
             </motion.div>
           </div>
         </div>
@@ -185,7 +189,7 @@ const Index = () => {
       {/* Tonight's music banner */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
-          <img src={musicHero} alt="DJ at the bar" className="w-full h-full object-cover" />
+          <img src={barPhoto6b} alt="DJ at the bar" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-background/75 backdrop-blur-sm" />
         </div>
         <div className="relative container mx-auto max-w-5xl py-20 px-4 md:px-8 text-center">
@@ -230,7 +234,7 @@ const Index = () => {
               viewport={{ once: true }}
               className="rounded-xl overflow-hidden aspect-[4/3]"
             >
-              <img src={eventsHero} alt="Full moon party" className="w-full h-full object-cover" />
+              <img src={barPhoto2} alt="Party at the bar" className="w-full h-full object-cover" />
             </motion.div>
             <motion.div
               initial={{ opacity: 0, x: 30 }}
@@ -394,7 +398,7 @@ const Index = () => {
       {/* Final CTA */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
-          <img src={gallery6} alt="Friends at the bar" className="w-full h-full object-cover" />
+          <img src={barPhoto10} alt="Reggae Bar exterior" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-background/80 backdrop-blur-sm" />
         </div>
         <div className="relative container mx-auto max-w-3xl py-20 px-4 text-center">
