@@ -29,7 +29,7 @@ const HiringPopup = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-[100] bg-black/70 backdrop-blur-md"
+            className="fixed inset-0 z-[100] bg-black/40 backdrop-blur-lg"
             onClick={close}
           />
 
@@ -60,12 +60,20 @@ const HiringPopup = () => {
               {/* Close button */}
               <motion.button
                 onClick={close}
-                className="absolute top-3 right-3 z-10 bg-black/80 hover:bg-primary/80 rounded-full p-1.5 text-white transition-colors duration-200"
+                className="absolute -top-3 -right-3 z-10 bg-red-600 hover:bg-red-500 rounded-full p-2 text-white shadow-[0_0_15px_rgba(239,68,68,0.7)] transition-colors duration-200"
                 aria-label="Close"
-                whileHover={{ scale: 1.15, rotate: 90 }}
+                whileHover={{ scale: 1.2, rotate: 90 }}
                 whileTap={{ scale: 0.9 }}
+                animate={{
+                  boxShadow: [
+                    "0 0 10px rgba(239,68,68,0.5)",
+                    "0 0 25px rgba(239,68,68,0.8)",
+                    "0 0 10px rgba(239,68,68,0.5)",
+                  ],
+                }}
+                transition={{ duration: 1.5, repeat: Infinity }}
               >
-                <X size={18} />
+                <X size={20} />
               </motion.button>
 
               {/* Reggae stripe top */}
