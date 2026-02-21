@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MapPin, Clock, Phone, MessageCircle, Instagram, Facebook, Navigation, Car, Bike } from "lucide-react";
+import { MapPin, Clock, Phone, Facebook, Navigation, Car, Bike } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import contactHero from "@/assets/bar-photo-10.webp";
 
@@ -60,22 +60,19 @@ const Contact = () => {
               <Phone className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
               <div>
                 <h3 className="font-display text-lg text-foreground mb-1">Get in Touch</h3>
-                <p className="text-muted-foreground">+66 XX XXX XXXX</p>
-                <p className="text-xs text-muted-foreground mt-1">WhatsApp or call anytime after 3 PM</p>
+                <p className="text-muted-foreground">094-879-4811</p>
+                <p className="text-xs text-muted-foreground mt-1">Call anytime after 3 PM</p>
               </div>
             </div>
 
             <div className="flex gap-3">
               <Button variant="glow" size="lg" className="flex-1 gap-2" asChild>
-                <a href="https://wa.me/66XXXXXXXX" target="_blank" rel="noopener noreferrer">
-                  <MessageCircle className="w-5 h-5" /> WhatsApp
+                <a href="tel:0948794811">
+                  <Phone className="w-5 h-5" /> Call Us
                 </a>
               </Button>
               <Button variant="glow-outline" size="icon" asChild>
-                <a href="#" aria-label="Instagram"><Instagram className="w-5 h-5" /></a>
-              </Button>
-              <Button variant="glow-outline" size="icon" asChild>
-                <a href="#" aria-label="Facebook"><Facebook className="w-5 h-5" /></a>
+                <a href="https://www.facebook.com/profile.php?id=61588414678100" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><Facebook className="w-5 h-5" /></a>
               </Button>
             </div>
           </motion.div>

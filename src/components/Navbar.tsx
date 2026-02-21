@@ -41,7 +41,7 @@ const Navbar = () => {
           <motion.img
             src={logo}
             alt="Phratamnak Reggae Bar"
-            className="h-12 w-auto object-contain"
+            className="h-12 w-auto object-contain drop-shadow-[0_2px_8px_hsl(var(--primary)/0.5)]"
             whileHover={{ scale: 1.05 }}
           />
         </Link>
