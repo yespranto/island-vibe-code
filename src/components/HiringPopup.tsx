@@ -29,7 +29,7 @@ const HiringPopup = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-[100] bg-black/40 backdrop-blur-lg"
+            className="fixed inset-0 z-[100] bg-black/40 backdrop-blur-sm"
             onClick={close}
           />
 
@@ -47,7 +47,7 @@ const HiringPopup = () => {
             className="fixed inset-0 z-[101] flex items-center justify-center p-4 pointer-events-none"
           >
             <motion.div
-              className="relative max-w-sm w-full pointer-events-auto rounded-2xl overflow-hidden shadow-[0_0_40px_hsl(var(--primary)/0.4),0_20px_60px_rgba(0,0,0,0.5)] border-2 border-primary/50"
+              className="relative max-w-sm w-full pointer-events-auto rounded-2xl overflow-visible shadow-[0_0_40px_hsl(var(--primary)/0.4),0_20px_60px_rgba(0,0,0,0.5)] border-2 border-primary/50"
               animate={{
                 boxShadow: [
                   "0 0 30px hsl(var(--primary) / 0.3), 0 20px 60px rgba(0,0,0,0.5)",
@@ -60,7 +60,7 @@ const HiringPopup = () => {
               {/* Close button */}
               <motion.button
                 onClick={close}
-                className="absolute -top-3 -right-3 z-10 bg-red-600 hover:bg-red-500 rounded-full p-2 text-white shadow-[0_0_15px_rgba(239,68,68,0.7)] transition-colors duration-200"
+                className="absolute -top-3 -right-3 z-20 bg-red-600 hover:bg-red-500 rounded-full p-2.5 text-white shadow-[0_0_15px_rgba(239,68,68,0.7)] transition-colors duration-200"
                 aria-label="Close"
                 whileHover={{ scale: 1.2, rotate: 90 }}
                 whileTap={{ scale: 0.9 }}
@@ -83,7 +83,7 @@ const HiringPopup = () => {
               <img
                 src={popupImage}
                 alt="รับสมัครพนักงานสาวสวย - Phratamnak Reggae Bar"
-                className="w-full h-auto block"
+                className="w-full h-auto block rounded-2xl"
               />
 
               {/* Reggae stripe bottom */}
