@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
-import popupImage from "@/assets/popup-hiring.jpeg";
+import popupImage from "@/assets/popup-hiring.png";
 
 const HiringPopup = () => {
   const [open, setOpen] = useState(false);
@@ -23,34 +23,64 @@ const HiringPopup = () => {
     <AnimatePresence>
       {open && (
         <>
+          {/* Backdrop */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] bg-black/60 backdrop-blur-sm"
+            transition={{ duration: 0.3 }}
+            className="fixed inset-0 z-[100] bg-black/70 backdrop-blur-md"
             onClick={close}
           />
+
+          {/* Popup */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.85, y: 40 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.85, y: 40 }}
-            transition={{ type: "spring", damping: 20, stiffness: 300 }}
+            initial={{ opacity: 0, scale: 0.5, y: 60, rotateX: 15 }}
+            animate={{ opacity: 1, scale: 1, y: 0, rotateX: 0 }}
+            exit={{ opacity: 0, scale: 0.7, y: 40 }}
+            transition={{
+              type: "spring",
+              damping: 18,
+              stiffness: 250,
+              mass: 0.8,
+            }}
             className="fixed inset-0 z-[101] flex items-center justify-center p-4 pointer-events-none"
           >
-            <div className="relative max-w-sm w-full pointer-events-auto rounded-xl overflow-hidden shadow-2xl border-2 border-primary/40">
-              <button
+            <motion.div
+              className="relative max-w-sm w-full pointer-events-auto rounded-2xl overflow-hidden shadow-[0_0_40px_hsl(var(--primary)/0.4),0_20px_60px_rgba(0,0,0,0.5)] border-2 border-primary/50"
+              animate={{
+                boxShadow: [
+                  "0 0 30px hsl(var(--primary) / 0.3), 0 20px 60px rgba(0,0,0,0.5)",
+                  "0 0 50px hsl(var(--primary) / 0.6), 0 20px 60px rgba(0,0,0,0.5)",
+                  "0 0 30px hsl(var(--primary) / 0.3), 0 20px 60px rgba(0,0,0,0.5)",
+                ],
+              }}
+              transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+            >
+              {/* Close button */}
+              <motion.button
                 onClick={close}
-                className="absolute top-2 right-2 z-10 bg-black/70 hover:bg-black rounded-full p-1.5 text-white transition-colors"
+                className="absolute top-3 right-3 z-10 bg-black/80 hover:bg-primary/80 rounded-full p-1.5 text-white transition-colors duration-200"
                 aria-label="Close"
+                whileHover={{ scale: 1.15, rotate: 90 }}
+                whileTap={{ scale: 0.9 }}
               >
-                <X size={20} />
-              </button>
+                <X size={18} />
+              </motion.button>
+
+              {/* Reggae stripe top */}
+              <div className="reggae-stripe" />
+
+              {/* Image */}
               <img
                 src={popupImage}
-                alt="Hiring - Phratamnak Reggae Bar"
+                alt="รับสมัครพนักงานสาวสวย - Phratamnak Reggae Bar"
                 className="w-full h-auto block"
               />
-            </div>
+
+              {/* Reggae stripe bottom */}
+              <div className="reggae-stripe" />
+            </motion.div>
           </motion.div>
         </>
       )}
