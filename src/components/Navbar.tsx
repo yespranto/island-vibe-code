@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -37,27 +38,12 @@ const Navbar = () => {
       <div className="reggae-stripe" />
       <div className="container mx-auto flex items-center justify-between px-4 py-4">
         <Link to="/" className="flex items-center gap-2 group">
-          <motion.span
-            className="text-3xl"
-            animate={{ rotate: [0, -10, 10, -5, 0] }}
-            transition={{ duration: 2, repeat: Infinity, repeatDelay: 3 }}
-          >
-            🌴
-          </motion.span>
-          <motion.span
-            className="font-display text-2xl text-primary"
+          <motion.img
+            src={logo}
+            alt="Phratamnak Reggae Bar"
+            className="h-12 w-auto object-contain"
             whileHover={{ scale: 1.05 }}
-            animate={{
-              textShadow: [
-                "0 0 8px hsl(var(--primary) / 0.4)",
-                "0 0 20px hsl(var(--primary) / 0.8)",
-                "0 0 8px hsl(var(--primary) / 0.4)",
-              ],
-            }}
-            transition={{ duration: 2, repeat: Infinity }}
-          >
-            Phratamnak Reggae
-          </motion.span>
+          />
         </Link>
 
         {/* Desktop */}
